@@ -1,5 +1,7 @@
 * 作成デイレクリに移動
 
+* $ git clone https://github.com/yabu4696/develop_dockerfile/dockerfile
+
 * $ mv develop_dockerfile/dockerfile ./
 
 * $ rm -rf develop_dockerfile/
